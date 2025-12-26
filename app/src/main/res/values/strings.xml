@@ -1,0 +1,46 @@
+<resources>
+    <string name="app_name">Todo List</string>
+
+    <!-- Login -->
+    <string name="login_title">Đăng nhập</string>
+    <string name="username_hint">Tên đăng nhập</string>
+    <string name="password_hint">Mật khẩu</string>
+    <string name="login_button">Đăng nhập</string>
+    <string name="register_prompt">Chưa có tài khoản? Đăng ký ngay</string>
+
+    <!-- Register -->
+    <string name="register_title">Đăng ký tài khoản</string>
+    <string name="confirm_password_hint">Xác nhận mật khẩu</string>
+    <string name="email_hint">Email (tùy chọn)</string>
+    <string name="register_button">Đăng ký</string>
+
+    <!-- Task -->
+    <string name="task_title">Công việc của tôi</string>
+    <string name="add_task">Thêm công việc mới</string>
+    <string name="edit_task">Sửa công việc</string>
+    <string name="delete_task">Xóa công việc</string>
+    <string name="task_title_hint">Tiêu đề</string>
+    <string name="task_description_hint">Mô tả</string>
+    <string name="select_date">Chọn ngày</string>
+    <string name="empty_tasks">Chưa có công việc nào\nNhấn + để thêm công việc mới</string>
+
+    <!-- Menu -->
+    <string name="logout">Đăng xuất</string>
+    <string name="delete_all_tasks">Xóa tất cả công việc</string>
+
+    <!-- Messages -->
+    <string name="login_success">Đăng nhập thành công!</string>
+    <string name="register_success">Đăng ký thành công!</string>
+    <string name="task_added">Thêm công việc thành công</string>
+    <string name="task_updated">Cập nhật công việc thành công</string>
+    <string name="task_deleted">Xóa công việc thành công</string>
+
+    <!-- Errors -->
+    <string name="error_empty_fields">Vui lòng nhập đầy đủ thông tin</string>
+    <string name="error_username_short">Tên đăng nhập phải có ít nhất 3 ký tự</string>
+    <string name="error_password_short">Mật khẩu phải có ít nhất 6 ký tự</string>
+    <string name="error_password_mismatch">Mật khẩu xác nhận không khớp</string>
+    <string name="error_login_failed">Đăng nhập thất bại</string>
+    <string name="error_register_failed">Đăng ký thất bại</string>
+    <string name="error_username_exists">Tên đăng nhập đã tồn tại</string>
+</resources>
